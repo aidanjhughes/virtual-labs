@@ -93,3 +93,7 @@ Email: [aidan.j.hughes@sheffield.ac.uk](mailto:aidan.j.hughes@sheffield.ac.uk)
 
 Copyright © 2026 Aidan Hughes. Released under the [MIT License](LICENSE): you are free to use, copy, modify and
 share this tool, provided the copyright and licence notice is kept with it.
+
+## AI Usage
+
+This virtual lab was produced with assistance from Claude.
