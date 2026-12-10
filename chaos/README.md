@@ -20,17 +20,17 @@ Append `#lorenz` to the URL (`index.html#lorenz`) to open straight onto the Lore
 Point masses $m_1, m_2$ on light rigid rods $L_1, L_2$, with angles $\theta_1, \theta_2$ measured from the
 downward vertical and $\omega_i = \dot\theta_i$. There is no damping, so the total energy is conserved.
 
-$$
+```math
 \ddot\theta_1 = \frac{-g(2m_1+m_2)\sin\theta_1 - m_2 g\sin(\theta_1-2\theta_2)
   - 2\sin(\theta_1-\theta_2)\,m_2\left(\omega_2^2L_2 + \omega_1^2L_1\cos(\theta_1-\theta_2)\right)}
   {L_1\left(2m_1+m_2-m_2\cos(2\theta_1-2\theta_2)\right)}
-$$
+```
 
-$$
+```math
 \ddot\theta_2 = \frac{2\sin(\theta_1-\theta_2)\left(\omega_1^2L_1(m_1+m_2) + g(m_1+m_2)\cos\theta_1
   + \omega_2^2L_2m_2\cos(\theta_1-\theta_2)\right)}
   {L_2\left(2m_1+m_2-m_2\cos(2\theta_1-2\theta_2)\right)}
-$$
+```
 
 | Parameter | Default |
 |---|---|
