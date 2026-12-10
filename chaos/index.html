@@ -50,8 +50,7 @@
   header h1 { font-size: 17px; margin: 0; }
   header .eq { color: var(--muted); font-size: 13px; }
   header .eq b { color: var(--ink); font-weight: 600; }
-  header { position: relative; padding-right: 120px; }
-  header .home { position: absolute; top: 7px; right: 16px; padding: 4px 10px; border: 1px solid #c3cad6;
+  header .home { flex: none; padding: 4px 10px; border: 1px solid #c3cad6;
     border-radius: 5px; background: #f7f8fb; color: var(--ink); text-decoration: none; font-size: 13px; }
   header .home:hover { background: #eaeef5; }
   header .home:focus-visible { outline: 2px solid var(--accent); outline-offset: 2px; }
@@ -134,13 +133,13 @@
 </head>
 <body>
 <header>
+  <a class="home" href="https://aidanjhughes.github.io/virtual-labs/">&larr; All labs</a>
   <h1>Virtual Lab: Chaos</h1>
   <div class="tabs" role="group" aria-label="System">
     <button id="tabPendulum" aria-pressed="true">Double pendulum</button>
     <button id="tabLorenz" aria-pressed="false">Lorenz system</button>
   </div>
   <span class="eq" id="eq"></span>
-  <a class="home" href="https://aidanjhughes.github.io/virtual-labs/">&larr; All labs</a>
 </header>
 
 <main>
