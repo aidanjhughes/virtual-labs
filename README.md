@@ -6,10 +6,10 @@ The purpose of this repository is to provide virtual browser-based laboratories 
 
 ## Contents
 
-_Last updated: 15 November 2026_
+_Last updated: 10 December 2026_
 
 - The Jump Phenomenon
-- Coming soon: Chaos??
+- Chaos
 
 ## Contact
 
