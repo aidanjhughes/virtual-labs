@@ -13,7 +13,7 @@ _Last updated: 10 December 2026_
 
 ## Contact
 
-If you have any ideas for virtual labs that aren't included here, please feel free to get in touch!
+If you have any ideas for virtual labs that aren't included here, suggestions for the presentation, or spot any errors, please feel free to get in touch!
 
 Dr Aidan Hughes\
 Dynamics Research Group\
